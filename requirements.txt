@@ -1,0 +1,6 @@
+google-generativeai
+typer
+rich
+pyinstaller
+python-dotenv
+requests
